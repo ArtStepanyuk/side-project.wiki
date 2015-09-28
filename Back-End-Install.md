@@ -1,20 +1,19 @@
 * install git (https://git-scm.com/book/en/v2/Getting-Started-Installing-Git);
 * install JDK (http://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html);
 * check JDK: execute in cmd "java -version"
-
-	`java version "1.8.0_45"`
-	`Java(TM) SE Runtime Environment (build 1.8.0_45-b14)`
-	`Java HotSpot(TM) 64-Bit Server VM (build 25.45-b02, mixed mode)`
+`java version "1.8.0_45"`	
+`Java(TM) SE Runtime Environment (build 1.8.0_45-b14)`
+`Java HotSpot(TM) 64-Bit Server VM (build 25.45-b02, mixed mode)`
 * install mysql (PORT 3306)
 * check mysql: execute in cmd "mysql -v"
-	`Server version: 5.6.26 MySQL Community Server (GPL)`
+`Server version: 5.6.26 MySQL Community Server (GPL)`
 * create database and user:
-	execute in cmd `mysql -u root -p`
-	enter root password for mysql which was setted during installation;
-	`mysql>	CREATE DATABASE charity DEFAULT CHARACTER SET utf8;`
-  		`CREATE USER 'charityAdmin'@'localhost' IDENTIFIED BY 'CharServ2015';`
-  		`GRANT ALL PRIVILEGES ON * . * TO 'charityAdmin'@'localhost';`
-  		`FLUSH PRIVILEGES;`
+execute in cmd `mysql -u root -p`
+enter root password for mysql which was setted during installation;
+`mysql>	CREATE DATABASE charity DEFAULT CHARACTER SET utf8;`
+`CREATE USER 'charityAdmin'@'localhost' IDENTIFIED BY 'CharServ2015';`
+`GRANT ALL PRIVILEGES ON * . * TO 'charityAdmin'@'localhost';`
+`FLUSH PRIVILEGES;`
 * clone project with git on your local machine;
 * install maven;
 * start maven;
